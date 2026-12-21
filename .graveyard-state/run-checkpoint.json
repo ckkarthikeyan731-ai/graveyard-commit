@@ -1,0 +1,272 @@
+{
+  "runId": "run-1797869592790",
+  "repoPath": ".",
+  "status": "completed",
+  "currentStepIndex": 3,
+  "completedAgents": [
+    "scout",
+    "security",
+    "planner"
+  ],
+  "findings": [
+    {
+      "id": "todo-backend\\src\\crew\\orchestrator.ts-43",
+      "agentId": "scout",
+      "category": "todo",
+      "severity": "low",
+      "title": "Unresolved TODO/FIXME comment",
+      "description": "// Check for TODO/FIXME",
+      "file": "backend\\src\\crew\\orchestrator.ts",
+      "line": 43
+    },
+    {
+      "id": "todo-backend\\src\\crew\\orchestrator.ts-46",
+      "agentId": "scout",
+      "category": "todo",
+      "severity": "low",
+      "title": "Unresolved TODO/FIXME comment",
+      "description": "if (line.includes('TODO') || line.includes('FIXME')) {",
+      "file": "backend\\src\\crew\\orchestrator.ts",
+      "line": 46
+    },
+    {
+      "id": "todo-backend\\src\\crew\\orchestrator.ts-53",
+      "agentId": "scout",
+      "category": "todo",
+      "severity": "low",
+      "title": "Unresolved TODO/FIXME comment",
+      "description": "title: 'Unresolved TODO/FIXME comment',",
+      "file": "backend\\src\\crew\\orchestrator.ts",
+      "line": 53
+    },
+    {
+      "id": "todo-frontend\\src\\App.tsx-72",
+      "agentId": "scout",
+      "category": "todo",
+      "severity": "low",
+      "title": "Unresolved TODO/FIXME comment",
+      "description": "description: 'Walks repository tree for TODO/FIXME debt, stale modules, and oversized blobs.',",
+      "file": "frontend\\src\\App.tsx",
+      "line": 72
+    },
+    {
+      "id": "todo-frontend\\src\\App.tsx-131",
+      "agentId": "scout",
+      "category": "todo",
+      "severity": "low",
+      "title": "Unresolved TODO/FIXME comment",
+      "description": "title: 'Deferred error-handling TODO in crash recovery path',",
+      "file": "frontend\\src\\App.tsx",
+      "line": 131
+    },
+    {
+      "id": "todo-frontend\\src\\App.tsx-133",
+      "agentId": "scout",
+      "category": "todo",
+      "severity": "low",
+      "title": "Unresolved TODO/FIXME comment",
+      "description": "'Unresolved TODO marker guards atomic checkpoint replacement. Abrupt SIGKILL during partial writes could produce a truncated JSON snapshot.',",
+      "file": "frontend\\src\\App.tsx",
+      "line": 133
+    },
+    {
+      "id": "todo-frontend\\src\\App.tsx-136",
+      "agentId": "scout",
+      "category": "todo",
+      "severity": "low",
+      "title": "Unresolved TODO/FIXME comment",
+      "description": "fixCommand: 'rg -n \"TODO|FIXME\" backend/src/durable/',",
+      "file": "frontend\\src\\App.tsx",
+      "line": 136
+    },
+    {
+      "id": "todo-frontend\\src\\App.tsx-167",
+      "agentId": "scout",
+      "category": "todo",
+      "severity": "low",
+      "title": "Unresolved TODO/FIXME comment",
+      "description": "title: 'Stale FIXME comment left from initial scaffolding phase',",
+      "file": "frontend\\src\\App.tsx",
+      "line": 167
+    },
+    {
+      "id": "security-clean",
+      "agentId": "security",
+      "category": "security",
+      "severity": "low",
+      "title": "Security & Hygiene check passed",
+      "description": "No secrets found; .gitignore and LICENSE are present."
+    }
+  ],
+  "lastUpdated": "2026-12-21T16:13:16.442Z",
+  "report": {
+    "repoPath": "D:\\graveyard-commit",
+    "timestamp": "2026-12-21T16:13:16.442Z",
+    "score": 82,
+    "findings": [
+      {
+        "id": "todo-backend\\src\\crew\\orchestrator.ts-43",
+        "agentId": "scout",
+        "category": "todo",
+        "severity": "low",
+        "title": "Unresolved TODO/FIXME comment",
+        "description": "// Check for TODO/FIXME",
+        "file": "backend\\src\\crew\\orchestrator.ts",
+        "line": 43
+      },
+      {
+        "id": "todo-backend\\src\\crew\\orchestrator.ts-46",
+        "agentId": "scout",
+        "category": "todo",
+        "severity": "low",
+        "title": "Unresolved TODO/FIXME comment",
+        "description": "if (line.includes('TODO') || line.includes('FIXME')) {",
+        "file": "backend\\src\\crew\\orchestrator.ts",
+        "line": 46
+      },
+      {
+        "id": "todo-backend\\src\\crew\\orchestrator.ts-53",
+        "agentId": "scout",
+        "category": "todo",
+        "severity": "low",
+        "title": "Unresolved TODO/FIXME comment",
+        "description": "title: 'Unresolved TODO/FIXME comment',",
+        "file": "backend\\src\\crew\\orchestrator.ts",
+        "line": 53
+      },
+      {
+        "id": "todo-frontend\\src\\App.tsx-72",
+        "agentId": "scout",
+        "category": "todo",
+        "severity": "low",
+        "title": "Unresolved TODO/FIXME comment",
+        "description": "description: 'Walks repository tree for TODO/FIXME debt, stale modules, and oversized blobs.',",
+        "file": "frontend\\src\\App.tsx",
+        "line": 72
+      },
+      {
+        "id": "todo-frontend\\src\\App.tsx-131",
+        "agentId": "scout",
+        "category": "todo",
+        "severity": "low",
+        "title": "Unresolved TODO/FIXME comment",
+        "description": "title: 'Deferred error-handling TODO in crash recovery path',",
+        "file": "frontend\\src\\App.tsx",
+        "line": 131
+      },
+      {
+        "id": "todo-frontend\\src\\App.tsx-133",
+        "agentId": "scout",
+        "category": "todo",
+        "severity": "low",
+        "title": "Unresolved TODO/FIXME comment",
+        "description": "'Unresolved TODO marker guards atomic checkpoint replacement. Abrupt SIGKILL during partial writes could produce a truncated JSON snapshot.',",
+        "file": "frontend\\src\\App.tsx",
+        "line": 133
+      },
+      {
+        "id": "todo-frontend\\src\\App.tsx-136",
+        "agentId": "scout",
+        "category": "todo",
+        "severity": "low",
+        "title": "Unresolved TODO/FIXME comment",
+        "description": "fixCommand: 'rg -n \"TODO|FIXME\" backend/src/durable/',",
+        "file": "frontend\\src\\App.tsx",
+        "line": 136
+      },
+      {
+        "id": "todo-frontend\\src\\App.tsx-167",
+        "agentId": "scout",
+        "category": "todo",
+        "severity": "low",
+        "title": "Unresolved TODO/FIXME comment",
+        "description": "title: 'Stale FIXME comment left from initial scaffolding phase',",
+        "file": "frontend\\src\\App.tsx",
+        "line": 167
+      },
+      {
+        "id": "security-clean",
+        "agentId": "security",
+        "category": "security",
+        "severity": "low",
+        "title": "Security & Hygiene check passed",
+        "description": "No secrets found; .gitignore and LICENSE are present."
+      }
+    ],
+    "remediationPlan": {
+      "steps": [
+        {
+          "id": "step-1",
+          "title": "Fix: Unresolved TODO/FIXME comment",
+          "description": "// Check for TODO/FIXME",
+          "command": "git add backend\\src\\crew\\orchestrator.ts",
+          "risk": "low",
+          "estimatedImpact": "Improves repo hygiene"
+        },
+        {
+          "id": "step-2",
+          "title": "Fix: Unresolved TODO/FIXME comment",
+          "description": "if (line.includes('TODO') || line.includes('FIXME')) {",
+          "command": "git add backend\\src\\crew\\orchestrator.ts",
+          "risk": "low",
+          "estimatedImpact": "Improves repo hygiene"
+        },
+        {
+          "id": "step-3",
+          "title": "Fix: Unresolved TODO/FIXME comment",
+          "description": "title: 'Unresolved TODO/FIXME comment',",
+          "command": "git add backend\\src\\crew\\orchestrator.ts",
+          "risk": "low",
+          "estimatedImpact": "Improves repo hygiene"
+        },
+        {
+          "id": "step-4",
+          "title": "Fix: Unresolved TODO/FIXME comment",
+          "description": "description: 'Walks repository tree for TODO/FIXME debt, stale modules, and oversized blobs.',",
+          "command": "git add frontend\\src\\App.tsx",
+          "risk": "low",
+          "estimatedImpact": "Improves repo hygiene"
+        },
+        {
+          "id": "step-5",
+          "title": "Fix: Unresolved TODO/FIXME comment",
+          "description": "title: 'Deferred error-handling TODO in crash recovery path',",
+          "command": "git add frontend\\src\\App.tsx",
+          "risk": "low",
+          "estimatedImpact": "Improves repo hygiene"
+        },
+        {
+          "id": "step-6",
+          "title": "Fix: Unresolved TODO/FIXME comment",
+          "description": "'Unresolved TODO marker guards atomic checkpoint replacement. Abrupt SIGKILL during partial writes could produce a truncated JSON snapshot.',",
+          "command": "git add frontend\\src\\App.tsx",
+          "risk": "low",
+          "estimatedImpact": "Improves repo hygiene"
+        },
+        {
+          "id": "step-7",
+          "title": "Fix: Unresolved TODO/FIXME comment",
+          "description": "fixCommand: 'rg -n \"TODO|FIXME\" backend/src/durable/',",
+          "command": "git add frontend\\src\\App.tsx",
+          "risk": "low",
+          "estimatedImpact": "Improves repo hygiene"
+        },
+        {
+          "id": "step-8",
+          "title": "Fix: Unresolved TODO/FIXME comment",
+          "description": "title: 'Stale FIXME comment left from initial scaffolding phase',",
+          "command": "git add frontend\\src\\App.tsx",
+          "risk": "low",
+          "estimatedImpact": "Improves repo hygiene"
+        },
+        {
+          "id": "step-9",
+          "title": "Fix: Security & Hygiene check passed",
+          "description": "No secrets found; .gitignore and LICENSE are present.",
+          "risk": "low",
+          "estimatedImpact": "Improves repo hygiene"
+        }
+      ]
+    }
+  }
+}

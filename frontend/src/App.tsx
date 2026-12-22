@@ -650,7 +650,7 @@ export default function App() {
     if (demoMode) return;
     const t0 = performance.now();
     try {
-      const res = await apiFetch('/api/audit/status');
+      const res = await apiFetch('/api/state');
       const rtt = Math.round(performance.now() - t0);
       if (!res.ok) {
         setBackendOnline(false);
@@ -1666,7 +1666,7 @@ export default function App() {
               </div>
               <div style={{ border: '1px solid var(--border-hairline)', borderRadius: 'var(--radius-sm)', overflow: 'hidden' }}>
                 {[
-                  { method: 'GET', path: '/api/audit/status', note: 'Poll active run & findings' },
+                  { method: 'GET', path: '/api/state', note: 'Poll active run & findings' },
                   { method: 'POST', path: '/api/audit/start', note: 'Launch 3-stage audit crew' },
                   { method: 'POST', path: '/api/audit/crash', note: 'Simulate abrupt worker crash' },
                   { method: 'POST', path: '/api/audit/resume', note: 'Resume from saved checkpoint' },
